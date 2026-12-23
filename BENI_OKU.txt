@@ -5,16 +5,14 @@ kok dizinine (genelde public_html) FTP ile yukle. index.html kokte olmali.
 
 SAYFALAR
   index.html / tr.html                    Ana sayfa (EN / TR)
-  privacy.html / gizlilik.html            Gizlilik Politikasi
-  privacy-arcade.html / gizlilik-arcade.html  Alti yeni oyunun gizlilik sayfasi
+  privacy-arcade.html / gizlilik-arcade.html  Oyunlarin gizlilik sayfasi
                                           (oyunlar ve magazalar bu adresi gosteriyor, adini degistirme)
   terms.html / kullanim-sartlari.html     Kullanim Sartlari
   support.html / destek.html              Destek
-  delete-data.html / veri-silme.html      Veri silme (Google Play istiyor)
 
   app-ads.txt                             AdMob dogrulama dosyasi, kokte durmali
   assets/logo.svg / favicon.png           Logo ve sekme ikonu
-  assets/arcade/                          Alti yeni oyunun ikonlari ve ekran goruntuleri
+  assets/arcade/                          Oyunlarin ikonlari ve ekran goruntuleri
 
 E-POSTA: Sayfalarda info@justcreativegames.com yaziyor. Bu adresi ac
 ya da baska adres kullanacaksan tum .html dosyalarinda bul-degistir yap.
